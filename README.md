@@ -6,7 +6,7 @@ coding agent that works with numerous LLM providers.
 
 ## Supported tags and respective `Dockerfile` links
 
-- [`latest`](https://github.com/cavcrosby/opencode/blob/main/Dockerfile)
+- [`latest`](https://github.com/cavcrosby/opencode/blob/main/src/Dockerfile)
 
 ## How to use this image
 
