@@ -3,7 +3,6 @@ FROM debian:unstable
 
 ENV USER_NAME="opencode"
 ENV DEBIAN_FRONTEND="noninteractive"
-ENV OPENCODE_EXPERIMENTAL_FILEWATCHER=1
 
 RUN <<_EOF_
 apt-get update
@@ -20,7 +19,7 @@ apt-get install \
     "python3-pip" \
     "python3.14-venv"
 
-npm install --global --allow-scripts "opencode-ai" "opencode-ai@latest"
+npm install --global --allow-scripts "@opencode/cli" "@opencode/cli"
 _EOF_
 
 COPY "./opentofu.sources" "/etc/apt/sources.list.d"
@@ -50,6 +49,7 @@ RUN <<_EOF_
 python -m pip install --upgrade "pip"
 python -m pip install "git+https://github.com/aws/aws-cli.git@v2"
 printf "\n%s\n" 'PS1="(${VIRTUAL_ENV##*/}) ${PS1}"' >> "${HOME}/.bashrc"
+mkdir --parents "${HOME}/.config/opencode"
 _EOF_
 
 ENTRYPOINT ["opencode"]
