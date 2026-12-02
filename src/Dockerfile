@@ -11,8 +11,10 @@ apt-get install \
     --no-install-recommends \
     "ca-certificates" \
     "cabal-install" \
+    "curl" \
     "git" \
     "jq" \
+    "make" \
     "nodejs" \
     "npm" \
     "python3" \
