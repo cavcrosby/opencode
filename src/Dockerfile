@@ -12,14 +12,19 @@ apt-get install \
     "ca-certificates" \
     "cabal-install" \
     "curl" \
+    "fd-find" \
+    "file" \
     "git" \
     "jq" \
+    "less" \
     "make" \
     "nodejs" \
     "npm" \
     "python3" \
     "python3-pip" \
-    "python3.14-venv"
+    "python3.14-venv" \
+    "ripgrep" \
+    "tree"
 
 npm install --global --allow-scripts "@opencode/cli" "@opencode/cli"
 _EOF_
