@@ -15,6 +15,7 @@ apt-get install \
     "fd-find" \
     "file" \
     "git" \
+    "golang" \
     "jq" \
     "less" \
     "make" \
