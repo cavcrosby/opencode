@@ -57,7 +57,8 @@ RUN <<_EOF_
 python -m pip install --upgrade "pip"
 python -m pip install "git+https://github.com/aws/aws-cli.git@v2"
 printf "\n%s\n" 'PS1="(${VIRTUAL_ENV##*/}) ${PS1}"' >> "${HOME}/.bashrc"
-mkdir --parents "${HOME}/.config/opencode"
+mkdir --parents "${HOME}/.config/opencode" "${HOME}/.local/state"
 _EOF_
 
+VOLUME ["/home/${USER_NAME}/.local/share/opencode"]
 ENTRYPOINT ["opencode"]
