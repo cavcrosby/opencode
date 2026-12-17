@@ -60,4 +60,5 @@ printf "\n%s\n" 'PS1="(${VIRTUAL_ENV##*/}) ${PS1}"' >> "${HOME}/.bashrc"
 mkdir --parents "${HOME}/.config/opencode"
 _EOF_
 
+VOLUME ["${HOME}/.local/share/opencode"]
 ENTRYPOINT ["opencode"]
